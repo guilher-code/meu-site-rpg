@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha de RPG</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+      padding: 20px;
+    }
+    .ficha {
+      border: 2px solid #666;
+      padding: 20px;
+      max-width: 400px;
+      background: #222;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+      background: #333;
+      color: #eee;
+      border: 1px solid #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="ficha">
+    <h2>Ficha de RPG</h2>
+    <label>Nome: <input type="text" name="nome"></label>
+    <label>Classe: <input type="text" name="classe"></label>
+    <label>Vida: <input type="number" name="vida"></label>
+    <label>Força: <input type="number" name="forca"></label>
+    <label>Destreza: <input type="number" name="destreza"></label>
+  </div>
+</body>
+</html>
